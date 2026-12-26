@@ -27,9 +27,16 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 <!-- PROJECTS:START -->
 | Projeto | Descrição | Linguagem | Stars | Atualizado |
 | :--- | :--- | :--- | :---: | :---: |
-| [**Web-N-OS**](https://github.com/Edvan-Pinheiro/Web-N-OS) | Web-N-OS — Sistema operacional web interativo com interface de desktop em navegador desenvolvido por Edvan Pinheiro. | `JavaScript` | 0 | `2026-12-26` |
-| [**GrubUi**](https://github.com/Edvan-Pinheiro/GrubUi) | GrubUi-Boots — Interface gráfica e tema multiboot customizado em C e Python para Linux e Windows. | `C` | 0 | `2026-12-26` |
-| [**SPFE**](https://github.com/Edvan-Pinheiro/SPFE) | SPFE — Sistema de planejamento, gestão e automação desenvolvido em arquitetura web moderna por Edvan Pinheiro. | `C#` | 0 | `2026-12-26` |
+| [**VozTTS**](https://github.com/Edvan-Pinheiro/VozTTS) | Sintese neural de voz em portugues do Brasil com foco em privacidade local, leitura de textos e interface web. | `PHP` | 0 | `2026-12-26` |
+| [**Voxel-ID**](https://github.com/Edvan-Pinheiro/Voxel-ID) | Editor e motor de arte voxel 3D com animacao por keyframes voltado para web e desempenho em tempo real. | `JavaScript` | 0 | `2026-12-26` |
+| [**QRcode-Sakura**](https://github.com/Edvan-Pinheiro/QRcode-Sakura) | Gerador local de QR Code rapido e sem rastreamento com personalizacao visual e processamento direto no navegador. | `HTML` | 0 | `2026-12-26` |
+| [**PhotoED**](https://github.com/Edvan-Pinheiro/PhotoED) | Editor de imagens web em camadas construido com HTML5 Canvas e Fabric.js para edicao direta no navegador. | `JavaScript` | 0 | `2026-12-26` |
+| [**Linux-N**](https://github.com/Edvan-Pinheiro/Linux-N) | Catalogo interativo com 149 sistemas operacionais historicos e modernos de 1984 a 2025 com foco em leveza e descoberta. | `JavaScript` | 0 | `2026-12-26` |
+| [**KERNEL-ZERO**](https://github.com/Edvan-Pinheiro/KERNEL-ZERO) | Jogo 3D de mundo aberto no navegador com Three.js, combate com sabre bumerangue, fisica e suporte a teclado e toque. | `JavaScript` | 0 | `2026-12-26` |
+| [**GhostGhosts**](https://github.com/Edvan-Pinheiro/GhostGhosts) | Universo autoral de ficcao cientifica em pixel art com prototipo jogavel, sprites originais e demonstracao web. | `HTML` | 0 | `2026-12-26` |
+| [**Web-N-OS**](https://github.com/Edvan-Pinheiro/Web-N-OS) | Conceito de sistema operacional web com multiplas janelas, Modo Foco, launcher de aplicativos e execucao 100% offline no navega... | `JavaScript` | 0 | `2026-12-26` |
+| [**SPFE**](https://github.com/Edvan-Pinheiro/SPFE) | Show Photo Foto Editor: editor de imagens desktop em C# e .NET WinForms com filtros, ajustes de matriz de pixels e executavel W... | `C#` | 0 | `2026-12-26` |
+| [**GrubUi**](https://github.com/Edvan-Pinheiro/GrubUi) | Bootloader grafico moderno zero-flicker em C sobre GRUB2 e Ventoy com suporte UEFI e Legacy, temas personalizaveis e instaladores. | `C` | 0 | `2026-12-26` |
 <!-- PROJECTS:END -->
 
 ---
@@ -50,7 +57,7 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 | [**Projetos interativos no navegador: QRcode Sakura 3D, Academia N1 e ferramentas web em edvan.org**](https://dev.to/edvan_pinheiro/projetos-interativos-no-navegador-qrcode-sakura-3d-academia-n1-e-ferramentas-web-em-edvanorg-32bb) | `2026-12-26` | `3 min` |
 | [**Bastidores de Jornada de Edvan: criando um jogo interativo no navegador com personagem autoral**](https://dev.to/edvan_pinheiro/bastidores-de-jornada-de-edvan-criando-um-jogo-interativo-no-navegador-com-personagem-autoral-4l86) | `2026-12-26` | `3 min` |
 | [**Performance web real no 4G: como deixei o edvan.org ultraleve sem frameworks pesados**](https://dev.to/edvan_pinheiro/performance-web-real-no-4g-como-deixei-o-edvanorg-ultraleve-sem-frameworks-pesados-9j6) | `2026-12-26` | `3 min` |
-| [**Como construí o GrubUi: um menu multibooát rpido em C para UEFI e Linux**](https://dev.to/edvan_pinheiro/como-construi-o-grubui-um-menu-multilinuxcuefiopensourceboot-rapido-em-c-para-uefi-e-linux-2e84) | `2026-12-26` | `3 min` |
+| [**Como construí o GrubUi: um menu multiboot rápido em C para UEFI e Linux**](https://dev.to/edvan_pinheiro/como-construi-o-grubui-um-menu-multilinuxcuefiopensourceboot-rapido-em-c-para-uefi-e-linux-2e84) | `2026-12-26` | `3 min` |
 <!-- ARTICLES:END -->
 
 ---
