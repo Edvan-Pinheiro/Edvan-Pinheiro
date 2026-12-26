@@ -1,0 +1,45 @@
+name: Atualizar Perfil GitHub
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_readme.py"
+      - ".github/workflows/update-profile.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Atualizar README e card SVG dinamico
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: Edvan-Pinheiro
+        run: python3 scripts/update_readme.py
+
+      - name: Commit e push somente se houver alteracoes
+        run: |
+          git config user.name "Edvan Pinheiro"
+          git config user.email "contato@edvan.org"
+          git add README.md assets/github-overview.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: atualizar vitrine de projetos e metricas"
+            git push
+          else
+            echo "Sem alteracoes para publicar."
+          fi
