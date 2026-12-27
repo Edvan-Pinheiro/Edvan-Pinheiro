@@ -27,6 +27,9 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 <!-- PROJECTS:START -->
 | Projeto | Descrição | Linguagem | Stars | Atualizado |
 | :--- | :--- | :--- | :---: | :---: |
+| [**Ligando-os-Pontos**](https://github.com/Edvan-Pinheiro/Ligando-os-Pontos) | Jogo puzzle topologico interativo baseado no grafo nao-planar K3,3 rodando direto no navegador. | `HTML` | 0 | `2026-12-27` |
+| [**Texto-V**](https://github.com/Edvan-Pinheiro/Texto-V) | Conversor leve de texto para voz no navegador utilizando Web Speech API sem dependencias externas. | `HTML` | 0 | `2026-12-27` |
+| [**Senhas-S**](https://github.com/Edvan-Pinheiro/Senhas-S) | Painel de chamada de senhas normais e preferenciais para atendimento presencial com interface limpa e aviso sonoro. | `JavaScript` | 0 | `2026-12-27` |
 | [**VozTTS**](https://github.com/Edvan-Pinheiro/VozTTS) | Sintese neural de voz em portugues do Brasil com foco em privacidade local, leitura de textos e interface web. | `PHP` | 0 | `2026-12-26` |
 | [**Voxel-ID**](https://github.com/Edvan-Pinheiro/Voxel-ID) | Editor e motor de arte voxel 3D com animacao por keyframes voltado para web e desempenho em tempo real. | `JavaScript` | 0 | `2026-12-26` |
 | [**QRcode-Sakura**](https://github.com/Edvan-Pinheiro/QRcode-Sakura) | Gerador local de QR Code rapido e sem rastreamento com personalizacao visual e processamento direto no navegador. | `HTML` | 0 | `2026-12-26` |
