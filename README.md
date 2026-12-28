@@ -10,6 +10,7 @@
   <a href="https://www.linkedin.com/in/edvan-pinheiro/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-edvan--pinheiro-0D1117?style=flat-square" alt="LinkedIn Edvan Pinheiro" /></a>
   <a href="https://www.youtube.com/@edvan-org" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YouTube-%40edvan--org-0D1117?style=flat-square" alt="YouTube Edvan Pinheiro" /></a>
   <a href="https://www.instagram.com/edvan.pinheiro/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-%40edvan.pinheiro-0D1117?style=flat-square" alt="Instagram Edvan Pinheiro" /></a>
+  <a href="https://www.tiktok.com/@edvan.org" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/TikTok-%40edvan.org-0D1117?style=flat-square" alt="TikTok Edvan Pinheiro" /></a>
   <a href="https://www.facebook.com/edvan.org" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Facebook-edvan.org-0D1117?style=flat-square" alt="Facebook Edvan Pinheiro" /></a>
   <a href="mailto:contato@edvan.org"><img src="https://img.shields.io/badge/Email-contato%40edvan.org-0088FF?style=flat-square" alt="E-mail contato@edvan.org" /></a>
 </p>
@@ -87,5 +88,6 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 | **LinkedIn** | [linkedin.com/in/edvan-pinheiro](https://www.linkedin.com/in/edvan-pinheiro/) |
 | **YouTube** | [youtube.com/@edvan-org](https://www.youtube.com/@edvan-org) |
 | **Instagram** | [instagram.com/edvan.pinheiro](https://www.instagram.com/edvan.pinheiro/) |
+| **TikTok** | [tiktok.com/@edvan.org](https://www.tiktok.com/@edvan.org) |
 | **Facebook** | [facebook.com/edvan.org](https://www.facebook.com/edvan.org) |
 | **E-mail** | [contato@edvan.org](mailto:contato@edvan.org) |
