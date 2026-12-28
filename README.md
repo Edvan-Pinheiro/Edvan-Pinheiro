@@ -27,6 +27,8 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 <!-- PROJECTS:START -->
 | Projeto | Descrição | Linguagem | Stars | Atualizado |
 | :--- | :--- | :--- | :---: | :---: |
+| [**Timer-00**](https://github.com/Edvan-Pinheiro/Timer-00) | Temporizador e cronometro web por atividade nomeada com alerta sonoro e registro da ultima tarefa. | `HTML` | 0 | `2026-12-28` |
+| [**2048-Web**](https://github.com/Edvan-Pinheiro/2048-Web) | Implementacao web do classico jogo 2048 de blocos deslizantes com suporte completo a teclado e gestos de toque. | `JavaScript` | 0 | `2026-12-28` |
 | [**Ligando-os-Pontos**](https://github.com/Edvan-Pinheiro/Ligando-os-Pontos) | Jogo puzzle topologico interativo baseado no grafo nao-planar K3,3 rodando direto no navegador. | `HTML` | 0 | `2026-12-27` |
 | [**Texto-V**](https://github.com/Edvan-Pinheiro/Texto-V) | Conversor leve de texto para voz no navegador utilizando Web Speech API sem dependencias externas. | `HTML` | 0 | `2026-12-27` |
 | [**Senhas-S**](https://github.com/Edvan-Pinheiro/Senhas-S) | Painel de chamada de senhas normais e preferenciais para atendimento presencial com interface limpa e aviso sonoro. | `JavaScript` | 0 | `2026-12-27` |
