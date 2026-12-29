@@ -61,6 +61,7 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 <!-- ARTICLES:START -->
 | Artigo | Publicado | Leitura |
 | :--- | :---: | :---: |
+| [**Arquitetura front-end sem framework: 60fps reais no DOM e no Canvas**](https://dev.to/edvan_pinheiro/arquitetura-front-end-sem-framework-60fps-reais-no-dom-e-no-canvas-nph) | `2026-12-28` | `5 min` |
 | [**Projetos interativos no navegador: QRcode Sakura 3D, Academia N1 e ferramentas web em edvan.org**](https://dev.to/edvan_pinheiro/projetos-interativos-no-navegador-qrcode-sakura-3d-academia-n1-e-ferramentas-web-em-edvanorg-32bb) | `2026-12-26` | `3 min` |
 | [**Bastidores de Jornada de Edvan: criando um jogo interativo no navegador com personagem autoral**](https://dev.to/edvan_pinheiro/bastidores-de-jornada-de-edvan-criando-um-jogo-interativo-no-navegador-com-personagem-autoral-4l86) | `2026-12-26` | `3 min` |
 | [**Performance web real no 4G: como deixei o edvan.org ultraleve sem frameworks pesados**](https://dev.to/edvan_pinheiro/performance-web-real-no-4g-como-deixei-o-edvanorg-ultraleve-sem-frameworks-pesados-9j6) | `2026-12-26` | `3 min` |
