@@ -29,6 +29,9 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 <!-- PROJECTS:START -->
 | Projeto | Descrição | Linguagem | Stars | Atualizado |
 | :--- | :--- | :--- | :---: | :---: |
+| [**ContatZap**](https://github.com/Edvan-Pinheiro/ContatZap) | Interface de pre-atendimento comercial que simula chat de WhatsApp e abre conversa direta sem salvar o numero. | `HTML` | 0 | `2026-12-29` |
+| [**Janela-Perfeita**](https://github.com/Edvan-Pinheiro/Janela-Perfeita) | Componente reutilizavel de janelas arrastaveis estilo desktop em HTML, CSS e JavaScript puro com tema escuro. | `HTML` | 0 | `2026-12-29` |
+| [**Calculadora-Web**](https://github.com/Edvan-Pinheiro/Calculadora-Web) | Calculadora cientifica web responsiva com memoria completa (MC, MR, M+, M-, MS) e atalhos de teclado. | `JavaScript` | 0 | `2026-12-29` |
 | [**Timer-00**](https://github.com/Edvan-Pinheiro/Timer-00) | Temporizador e cronometro web por atividade nomeada com alerta sonoro e registro da ultima tarefa. | `HTML` | 0 | `2026-12-28` |
 | [**2048-Web**](https://github.com/Edvan-Pinheiro/2048-Web) | Implementacao web do classico jogo 2048 de blocos deslizantes com suporte completo a teclado e gestos de toque. | `JavaScript` | 0 | `2026-12-28` |
 | [**Ligando-os-Pontos**](https://github.com/Edvan-Pinheiro/Ligando-os-Pontos) | Jogo puzzle topologico interativo baseado no grafo nao-planar K3,3 rodando direto no navegador. | `HTML` | 0 | `2026-12-27` |
