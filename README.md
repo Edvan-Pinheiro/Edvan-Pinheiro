@@ -30,6 +30,8 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 <!-- PROJECTS:START -->
 | Projeto | Descrição | Linguagem | Stars | Atualizado |
 | :--- | :--- | :--- | :---: | :---: |
+| [**Mega-Numeros**](https://github.com/Edvan-Pinheiro/Mega-Numeros) | Gerador aleatorio de seis dezenas sem repeticoes para combinacoes numericas direto no navegador. | `HTML` | 0 | `2026-12-30` |
+| [**GGG-Web**](https://github.com/Edvan-Pinheiro/GGG-Web) | Wallpaper web dinamico e animado em pixel art ambientado no universo visual de GhostGhosts. | `HTML` | 0 | `2026-12-30` |
 | [**Print-App**](https://github.com/Edvan-Pinheiro/Print-App) | Aplicativo Android offline em Kotlin e Jetpack Compose para PDV, composicao de cupons, shortcodes, PDFs, imagens com dithering,... | `Kotlin` | 0 | `2026-12-30` |
 | [**CameraXY**](https://github.com/Edvan-Pinheiro/CameraXY) | Aplicativo nativo Android Kotlin para fotografar e gravar video simultaneamente em Vertical 9:16 e Horizontal 16:9 via Camera2... | `Kotlin` | 0 | `2026-12-30` |
 | [**Game-of-Life**](https://github.com/Edvan-Pinheiro/Game-of-Life) | Simulador competitivo multicor do Jogo da Vida de Conway (Multiverse Life) em HTML5 Canvas, CSS3 e JavaScript puro. | `HTML` | 0 | `2026-12-30` |
