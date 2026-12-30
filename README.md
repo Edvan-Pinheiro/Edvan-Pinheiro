@@ -30,24 +30,29 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 <!-- PROJECTS:START -->
 | Projeto | Descrição | Linguagem | Stars | Atualizado |
 | :--- | :--- | :--- | :---: | :---: |
-| [**ContatZap**](https://github.com/Edvan-Pinheiro/ContatZap) | Interface de pre-atendimento comercial que simula chat de WhatsApp e abre conversa direta sem salvar o numero. | `HTML` | 0 | `2026-12-29` |
-| [**Janela-Perfeita**](https://github.com/Edvan-Pinheiro/Janela-Perfeita) | Componente reutilizavel de janelas arrastaveis estilo desktop em HTML, CSS e JavaScript puro com tema escuro. | `HTML` | 0 | `2026-12-29` |
-| [**Calculadora-Web**](https://github.com/Edvan-Pinheiro/Calculadora-Web) | Calculadora cientifica web responsiva com memoria completa (MC, MR, M+, M-, MS) e atalhos de teclado. | `JavaScript` | 0 | `2026-12-29` |
-| [**Timer-00**](https://github.com/Edvan-Pinheiro/Timer-00) | Temporizador e cronometro web por atividade nomeada com alerta sonoro e registro da ultima tarefa. | `HTML` | 0 | `2026-12-28` |
-| [**2048-Web**](https://github.com/Edvan-Pinheiro/2048-Web) | Implementacao web do classico jogo 2048 de blocos deslizantes com suporte completo a teclado e gestos de toque. | `JavaScript` | 0 | `2026-12-28` |
-| [**Ligando-os-Pontos**](https://github.com/Edvan-Pinheiro/Ligando-os-Pontos) | Jogo puzzle topologico interativo baseado no grafo nao-planar K3,3 rodando direto no navegador. | `HTML` | 0 | `2026-12-27` |
-| [**Texto-V**](https://github.com/Edvan-Pinheiro/Texto-V) | Conversor leve de texto para voz no navegador utilizando Web Speech API sem dependencias externas. | `HTML` | 0 | `2026-12-27` |
-| [**Senhas-S**](https://github.com/Edvan-Pinheiro/Senhas-S) | Painel de chamada de senhas normais e preferenciais para atendimento presencial com interface limpa e aviso sonoro. | `JavaScript` | 0 | `2026-12-27` |
-| [**VozTTS**](https://github.com/Edvan-Pinheiro/VozTTS) | Sintese neural de voz em portugues do Brasil com foco em privacidade local, leitura de textos e interface web. | `PHP` | 0 | `2026-12-26` |
-| [**Voxel-ID**](https://github.com/Edvan-Pinheiro/Voxel-ID) | Editor e motor de arte voxel 3D com animacao por keyframes voltado para web e desempenho em tempo real. | `JavaScript` | 0 | `2026-12-26` |
-| [**QRcode-Sakura**](https://github.com/Edvan-Pinheiro/QRcode-Sakura) | Gerador local de QR Code rapido e sem rastreamento com personalizacao visual e processamento direto no navegador. | `HTML` | 0 | `2026-12-26` |
-| [**PhotoED**](https://github.com/Edvan-Pinheiro/PhotoED) | Editor de imagens web em camadas construido com HTML5 Canvas e Fabric.js para edicao direta no navegador. | `JavaScript` | 0 | `2026-12-26` |
-| [**Linux-N**](https://github.com/Edvan-Pinheiro/Linux-N) | Catalogo interativo com 149 sistemas operacionais historicos e modernos de 1984 a 2025 com foco em leveza e descoberta. | `JavaScript` | 0 | `2026-12-26` |
-| [**KERNEL-ZERO**](https://github.com/Edvan-Pinheiro/KERNEL-ZERO) | Jogo 3D de mundo aberto no navegador com Three.js, combate com sabre bumerangue, fisica e suporte a teclado e toque. | `JavaScript` | 0 | `2026-12-26` |
-| [**GhostGhosts**](https://github.com/Edvan-Pinheiro/GhostGhosts) | Universo autoral de ficcao cientifica em pixel art com prototipo jogavel, sprites originais e demonstracao web. | `HTML` | 0 | `2026-12-26` |
-| [**Web-N-OS**](https://github.com/Edvan-Pinheiro/Web-N-OS) | Conceito de sistema operacional web com multiplas janelas, Modo Foco, launcher de aplicativos e execucao 100% offline no navega... | `JavaScript` | 0 | `2026-12-26` |
-| [**SPFE**](https://github.com/Edvan-Pinheiro/SPFE) | Show Photo Foto Editor: editor de imagens desktop em C# e .NET WinForms com filtros, ajustes de matriz de pixels e executavel W... | `C#` | 0 | `2026-12-26` |
-| [**GrubUi**](https://github.com/Edvan-Pinheiro/GrubUi) | Bootloader grafico moderno zero-flicker em C sobre GRUB2 e Ventoy com suporte UEFI e Legacy, temas personalizaveis e instaladores. | `C` | 0 | `2026-12-26` |
+| [**Print-App**](https://github.com/Edvan-Pinheiro/Print-App) | Aplicativo Android offline em Kotlin e Jetpack Compose para PDV, composicao de cupons, shortcodes, PDFs, imagens com dithering,... | `Kotlin` | 0 | `2026-12-30` |
+| [**CameraXY**](https://github.com/Edvan-Pinheiro/CameraXY) | Aplicativo nativo Android Kotlin para fotografar e gravar video simultaneamente em Vertical 9:16 e Horizontal 16:9 via Camera2... | `Kotlin` | 0 | `2026-12-30` |
+| [**Game-of-Life**](https://github.com/Edvan-Pinheiro/Game-of-Life) | Simulador competitivo multicor do Jogo da Vida de Conway (Multiverse Life) em HTML5 Canvas, CSS3 e JavaScript puro. | `HTML` | 0 | `2026-12-30` |
+| [**TelaCam**](https://github.com/Edvan-Pinheiro/TelaCam) | Monitor HDMI USB OTG para Android em Kotlin com gravacao 1080p 60FPS e captura de tela. | `Kotlin` | 0 | `2026-12-30` |
+| [**Ligando-os-Pontos**](https://github.com/Edvan-Pinheiro/Ligando-os-Pontos) | Jogo puzzle topologico interativo baseado no grafo nao-planar K3,3 rodando direto no navegador. | `HTML` | 0 | `2026-12-30` |
+| [**2048-Web**](https://github.com/Edvan-Pinheiro/2048-Web) | Implementacao web do classico jogo 2048 de blocos deslizantes com suporte completo a teclado e gestos de toque. | `JavaScript` | 0 | `2026-12-30` |
+| [**Timer-00**](https://github.com/Edvan-Pinheiro/Timer-00) | Temporizador e cronometro web por atividade nomeada com alerta sonoro e registro da ultima tarefa. | `HTML` | 0 | `2026-12-30` |
+| [**Calculadora-Web**](https://github.com/Edvan-Pinheiro/Calculadora-Web) | Calculadora cientifica web responsiva com memoria completa (MC, MR, M+, M-, MS) e atalhos de teclado. | `JavaScript` | 0 | `2026-12-30` |
+| [**Janela-Perfeita**](https://github.com/Edvan-Pinheiro/Janela-Perfeita) | Componente reutilizavel de janelas arrastaveis estilo desktop em HTML, CSS e JavaScript puro com tema escuro. | `HTML` | 0 | `2026-12-30` |
+| [**Texto-V**](https://github.com/Edvan-Pinheiro/Texto-V) | Conversor leve de texto para voz no navegador utilizando Web Speech API sem dependencias externas. | `HTML` | 0 | `2026-12-30` |
+| [**Senhas-S**](https://github.com/Edvan-Pinheiro/Senhas-S) | Painel de chamada de senhas normais e preferenciais para atendimento presencial com interface limpa e aviso sonoro. | `JavaScript` | 0 | `2026-12-30` |
+| [**ContatZap**](https://github.com/Edvan-Pinheiro/ContatZap) | Interface de pre-atendimento comercial que simula chat de WhatsApp e abre conversa direta sem salvar o numero. | `HTML` | 0 | `2026-12-30` |
+| [**QRcode-Sakura**](https://github.com/Edvan-Pinheiro/QRcode-Sakura) | Gerador local de QR Code rapido e sem rastreamento com personalizacao visual e processamento direto no navegador. | `HTML` | 0 | `2026-12-30` |
+| [**GhostGhosts**](https://github.com/Edvan-Pinheiro/GhostGhosts) | Universo autoral de ficcao cientifica em pixel art com prototipo jogavel, sprites originais e demonstracao web. | `HTML` | 0 | `2026-12-30` |
+| [**SPFE**](https://github.com/Edvan-Pinheiro/SPFE) | Show Photo Foto Editor: editor de imagens desktop em C# e .NET WinForms com filtros, ajustes de matriz de pixels e executavel W... | `C#` | 0 | `2026-12-30` |
+| [**Voxel-ID**](https://github.com/Edvan-Pinheiro/Voxel-ID) | Editor e motor de arte voxel 3D com animacao por keyframes voltado para web e desempenho em tempo real. | `Rust` | 0 | `2026-12-30` |
+| [**Linux-N**](https://github.com/Edvan-Pinheiro/Linux-N) | Catalogo interativo com 149 sistemas operacionais historicos e modernos de 1984 a 2025 com foco em leveza e descoberta. | `JavaScript` | 0 | `2026-12-30` |
+| [**VozTTS**](https://github.com/Edvan-Pinheiro/VozTTS) | Sintese neural de voz em portugues do Brasil com foco em privacidade local, leitura de textos e interface web. | `JavaScript` | 0 | `2026-12-30` |
+| [**PhotoED**](https://github.com/Edvan-Pinheiro/PhotoED) | Editor de imagens web em camadas construido com HTML5 Canvas e Fabric.js para edicao direta no navegador. | `JavaScript` | 0 | `2026-12-30` |
+| [**Web-N-OS**](https://github.com/Edvan-Pinheiro/Web-N-OS) | Conceito de sistema operacional web com multiplas janelas, Modo Foco, launcher de aplicativos e execucao 100% offline no navega... | `JavaScript` | 0 | `2026-12-30` |
+| [**GrubUi**](https://github.com/Edvan-Pinheiro/GrubUi) | Bootloader grafico moderno zero-flicker em C sobre GRUB2 e Ventoy com suporte UEFI e Legacy, temas personalizaveis e instaladores. | `C` | 0 | `2026-12-30` |
+| [**KERNEL-ZERO**](https://github.com/Edvan-Pinheiro/KERNEL-ZERO) | Jogo 3D de mundo aberto no navegador com Three.js, combate com sabre bumerangue, fisica e suporte a teclado e toque. | `JavaScript` | 0 | `2026-12-30` |
+| [**PlugGuard**](https://github.com/Edvan-Pinheiro/PlugGuard) | Offline, open-source anti-theft charger alarm for Android with loud sirens, volume lock, PIN, and biometrics | `Kotlin` | 0 | `2026-12-29` |
 <!-- PROJECTS:END -->
 
 ---
