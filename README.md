@@ -30,6 +30,9 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 <!-- PROJECTS:START -->
 | Projeto | Descrição | Linguagem | Stars | Atualizado |
 | :--- | :--- | :--- | :---: | :---: |
+| [**Paginas-404**](https://github.com/Edvan-Pinheiro/Paginas-404) | Colecao criativa de paginas de erro 404 interativas em HTML, CSS e JavaScript para sites estaticos. | `HTML` | 0 | `2026-12-31` |
+| [**CardCred**](https://github.com/Edvan-Pinheiro/CardCred) | Simulador visual ficticio de cartao de credito para estudo de mascaras de formulario e animacao de virada 3D. | `HTML` | 0 | `2026-12-31` |
+| [**Views-YT**](https://github.com/Edvan-Pinheiro/Views-YT) | Simulador visual interativo de contador de visualizacoes inspirado no painel de metricas do YouTube Studio. | `HTML` | 0 | `2026-12-31` |
 | [**FalaT**](https://github.com/Edvan-Pinheiro/FalaT) | Ditado e teclado de voz 100% offline para Android. Processamento local no dispositivo, zero nuvem, zero INTERNET e código aberto. | `Kotlin` | 0 | `2026-12-31` |
 | [**PlugGuard**](https://github.com/Edvan-Pinheiro/PlugGuard) | Offline, open-source anti-theft charger alarm for Android with loud sirens, volume lock, PIN, and biometrics | `Kotlin` | 0 | `2026-12-30` |
 | [**Print-App**](https://github.com/Edvan-Pinheiro/Print-App) | Aplicativo Android offline em Kotlin e Jetpack Compose para PDV, composicao de cupons, shortcodes, PDFs, imagens com dithering,... | `Kotlin` | 0 | `2026-12-30` |
