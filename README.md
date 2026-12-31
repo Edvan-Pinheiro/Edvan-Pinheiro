@@ -30,12 +30,14 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 <!-- PROJECTS:START -->
 | Projeto | Descrição | Linguagem | Stars | Atualizado |
 | :--- | :--- | :--- | :---: | :---: |
-| [**Mega-Numeros**](https://github.com/Edvan-Pinheiro/Mega-Numeros) | Gerador aleatorio de seis dezenas sem repeticoes para combinacoes numericas direto no navegador. | `HTML` | 0 | `2026-12-30` |
-| [**GGG-Web**](https://github.com/Edvan-Pinheiro/GGG-Web) | Wallpaper web dinamico e animado em pixel art ambientado no universo visual de GhostGhosts. | `HTML` | 0 | `2026-12-30` |
+| [**FalaT**](https://github.com/Edvan-Pinheiro/FalaT) | Ditado e teclado de voz 100% offline para Android. Processamento local no dispositivo, zero nuvem, zero INTERNET e código aberto. | `Kotlin` | 0 | `2026-12-31` |
+| [**PlugGuard**](https://github.com/Edvan-Pinheiro/PlugGuard) | Offline, open-source anti-theft charger alarm for Android with loud sirens, volume lock, PIN, and biometrics | `Kotlin` | 0 | `2026-12-30` |
 | [**Print-App**](https://github.com/Edvan-Pinheiro/Print-App) | Aplicativo Android offline em Kotlin e Jetpack Compose para PDV, composicao de cupons, shortcodes, PDFs, imagens com dithering,... | `Kotlin` | 0 | `2026-12-30` |
 | [**CameraXY**](https://github.com/Edvan-Pinheiro/CameraXY) | Aplicativo nativo Android Kotlin para fotografar e gravar video simultaneamente em Vertical 9:16 e Horizontal 16:9 via Camera2... | `Kotlin` | 0 | `2026-12-30` |
-| [**Game-of-Life**](https://github.com/Edvan-Pinheiro/Game-of-Life) | Simulador competitivo multicor do Jogo da Vida de Conway (Multiverse Life) em HTML5 Canvas, CSS3 e JavaScript puro. | `HTML` | 0 | `2026-12-30` |
 | [**TelaCam**](https://github.com/Edvan-Pinheiro/TelaCam) | Monitor HDMI USB OTG para Android em Kotlin com gravacao 1080p 60FPS e captura de tela. | `Kotlin` | 0 | `2026-12-30` |
+| [**Mega-Numeros**](https://github.com/Edvan-Pinheiro/Mega-Numeros) | Gerador aleatorio de seis dezenas sem repeticoes para combinacoes numericas direto no navegador. | `HTML` | 0 | `2026-12-30` |
+| [**GGG-Web**](https://github.com/Edvan-Pinheiro/GGG-Web) | Wallpaper web dinamico e animado em pixel art ambientado no universo visual de GhostGhosts. | `HTML` | 0 | `2026-12-30` |
+| [**Game-of-Life**](https://github.com/Edvan-Pinheiro/Game-of-Life) | Simulador competitivo multicor do Jogo da Vida de Conway (Multiverse Life) em HTML5 Canvas, CSS3 e JavaScript puro. | `HTML` | 0 | `2026-12-30` |
 | [**Ligando-os-Pontos**](https://github.com/Edvan-Pinheiro/Ligando-os-Pontos) | Jogo puzzle topologico interativo baseado no grafo nao-planar K3,3 rodando direto no navegador. | `HTML` | 0 | `2026-12-30` |
 | [**2048-Web**](https://github.com/Edvan-Pinheiro/2048-Web) | Implementacao web do classico jogo 2048 de blocos deslizantes com suporte completo a teclado e gestos de toque. | `JavaScript` | 0 | `2026-12-30` |
 | [**Timer-00**](https://github.com/Edvan-Pinheiro/Timer-00) | Temporizador e cronometro web por atividade nomeada com alerta sonoro e registro da ultima tarefa. | `HTML` | 0 | `2026-12-30` |
@@ -54,7 +56,6 @@ Mantém o portfólio oficial em [edvan.org](https://edvan.org), o acervo de dist
 | [**Web-N-OS**](https://github.com/Edvan-Pinheiro/Web-N-OS) | Conceito de sistema operacional web com multiplas janelas, Modo Foco, launcher de aplicativos e execucao 100% offline no navega... | `JavaScript` | 0 | `2026-12-30` |
 | [**GrubUi**](https://github.com/Edvan-Pinheiro/GrubUi) | Bootloader grafico moderno zero-flicker em C sobre GRUB2 e Ventoy com suporte UEFI e Legacy, temas personalizaveis e instaladores. | `C` | 0 | `2026-12-30` |
 | [**KERNEL-ZERO**](https://github.com/Edvan-Pinheiro/KERNEL-ZERO) | Jogo 3D de mundo aberto no navegador com Three.js, combate com sabre bumerangue, fisica e suporte a teclado e toque. | `JavaScript` | 0 | `2026-12-30` |
-| [**PlugGuard**](https://github.com/Edvan-Pinheiro/PlugGuard) | Offline, open-source anti-theft charger alarm for Android with loud sirens, volume lock, PIN, and biometrics | `Kotlin` | 0 | `2026-12-29` |
 <!-- PROJECTS:END -->
 
 ---
